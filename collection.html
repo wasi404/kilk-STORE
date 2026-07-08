@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>e-commerce</title>
+    <title>Klik Store</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -71,7 +71,162 @@
     </nav>
     <!--Header Part End-->
 
-  
+    <section class="collection-page py-5">
+      <div class="container">
+        <div class="row g-4">
+          <aside class="col-lg-3">
+            <div class="filter-card p-4 rounded-4 shadow-sm">
+              <h4 class="fw-bold mb-3">Filter Products</h4>
+
+              <div class="mb-4">
+                <h6 class="fw-semibold mb-3">Categories</h6>
+                <div class="d-flex flex-column gap-2">
+                  <button class="filter-chip active" type="button" data-category="all">All Products</button>
+                  <button class="filter-chip" type="button" data-category="groceries">Groceries</button>
+                  <button class="filter-chip" type="button" data-category="fresh-fruits">Fresh Fruits</button>
+                  <button class="filter-chip" type="button" data-category="dairy">Dairy</button>
+                  <button class="filter-chip" type="button" data-category="beverages">Beverages</button>
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <label for="priceRange" class="form-label fw-semibold">Price Range</label>
+                <input type="range" class="form-range" id="priceRange" min="100" max="500" value="500" />
+                <div class="d-flex justify-content-between small text-muted mt-2">
+                  <span>৳100</span>
+                  <span id="priceValue">৳500</span>
+                </div>
+              </div>
+
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="inStockOnly" />
+                <label class="form-check-label fw-semibold" for="inStockOnly">In Stock Only</label>
+              </div>
+            </div>
+          </aside>
+
+          <div class="col-lg-9">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-4">
+              <div>
+                <p class="text-success fw-semibold mb-1">Premium Grocery Picks</p>
+                <h2 class="fw-bold mb-0">Fresh deals for every home</h2>
+              </div>
+              <div class="text-muted">Showing <span id="resultCount">6</span> products</div>
+            </div>
+
+            <div class="row row-cols-1 row-cols-md-3 g-4" id="productGrid">
+              <div class="col product-card-item" data-category="fresh-fruits" data-price="288" data-stock="true">
+                <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                  <div class="product-image bg-gradient-green">
+                    <span></span>
+                  </div>
+                  <div class="card-body">
+                    <span class="badge bg-success-subtle text-success mb-2">Save 10%</span>
+                    <h5 class="card-title fw-bold">Organic Apples</h5>
+                    <p class="text-muted small mb-2">1 kg • Fresh & crunchy</p>
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                      <span class="text-decoration-line-through text-muted">৳320</span>
+                      <span class="fw-bold text-success">৳288</span>
+                    </div>
+                    <button class="btn btn-success w-100 add-to-cart-btn">Add to Cart</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col product-card-item" data-category="dairy" data-price="180" data-stock="true">
+                <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                  <div class="product-image bg-gradient-yellow">
+                    <span>🥛</span>
+                  </div>
+                  <div class="card-body">
+                    <span class="badge bg-success-subtle text-success mb-2">Save 10%</span>
+                    <h5 class="card-title fw-bold">Fresh Milk</h5>
+                    <p class="text-muted small mb-2">500 ml • Pure dairy</p>
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                      <span class="text-decoration-line-through text-muted">৳200</span>
+                      <span class="fw-bold text-success">৳180</span>
+                    </div>
+                    <button class="btn btn-success w-100 add-to-cart-btn">Add to Cart</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col product-card-item" data-category="groceries" data-price="240" data-stock="true">
+                <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                  <div class="product-image bg-gradient-orange">
+                    <span>🍚</span>
+                  </div>
+                  <div class="card-body">
+                    <span class="badge bg-success-subtle text-success mb-2">Save 10%</span>
+                    <h5 class="card-title fw-bold">Premium Rice</h5>
+                    <p class="text-muted small mb-2">2 kg • Aromatic grain</p>
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                      <span class="text-decoration-line-through text-muted">৳266</span>
+                      <span class="fw-bold text-success">৳240</span>
+                    </div>
+                    <button class="btn btn-success w-100 add-to-cart-btn">Add to Cart</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col product-card-item" data-category="beverages" data-price="140" data-stock="true">
+                <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                  <div class="product-image bg-gradient-blue">
+                    <span>🧃</span>
+                  </div>
+                  <div class="card-body">
+                    <span class="badge bg-success-subtle text-success mb-2">Save 10%</span>
+                    <h5 class="card-title fw-bold">Sparkling Water</h5>
+                    <p class="text-muted small mb-2">1.5 L • Chilled & fresh</p>
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                      <span class="text-decoration-line-through text-muted">৳156</span>
+                      <span class="fw-bold text-success">৳140</span>
+                    </div>
+                    <button class="btn btn-success w-100 add-to-cart-btn">Add to Cart</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col product-card-item" data-category="dairy" data-price="260" data-stock="false">
+                <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                  <div class="product-image bg-gradient-pink">
+                    <span>🥚</span>
+                  </div>
+                  <div class="card-body">
+                    <span class="badge bg-success-subtle text-success mb-2">Save 10%</span>
+                    <h5 class="card-title fw-bold">Farm Eggs</h5>
+                    <p class="text-muted small mb-2">12 pcs • Country fresh</p>
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                      <span class="text-decoration-line-through text-muted">৳289</span>
+                      <span class="fw-bold text-success">৳260</span>
+                    </div>
+                    <button class="btn btn-success w-100 add-to-cart-btn">Add to Cart</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col product-card-item" data-category="fresh-fruits" data-price="320" data-stock="true">
+                <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                  <div class="product-image bg-gradient-lime">
+                    <span>🥑</span>
+                  </div>
+                  <div class="card-body">
+                    <span class="badge bg-success-subtle text-success mb-2">Save 10%</span>
+                    <h5 class="card-title fw-bold">Avocado</h5>
+                    <p class="text-muted small mb-2">2 pcs • Creamy & rich</p>
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                      <span class="text-decoration-line-through text-muted">৳356</span>
+                      <span class="fw-bold text-success">৳320</span>
+                    </div>
+                    <button class="btn btn-success w-100 add-to-cart-btn">Add to Cart</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!--Footer Part Start-->
     <!--====== FOOTER ONE PART START ======-->
@@ -204,5 +359,60 @@
 
     <script src="jss/bootstrap.bundle.min.js"></script>
     <script src="jss/script.js"></script>
+    <script>
+      const chips = document.querySelectorAll('.filter-chip');
+      const cards = document.querySelectorAll('.product-card-item');
+      const priceRange = document.getElementById('priceRange');
+      const priceValue = document.getElementById('priceValue');
+      const stockCheckbox = document.getElementById('inStockOnly');
+      const resultCount = document.getElementById('resultCount');
+
+      function applyFilters() {
+        const activeChip = document.querySelector('.filter-chip.active');
+        const selectedCategory = activeChip ? activeChip.dataset.category : 'all';
+        const maxPrice = Number(priceRange.value);
+        const showOnlyStock = stockCheckbox.checked;
+        let visibleCount = 0;
+
+        cards.forEach((card) => {
+          const category = card.dataset.category;
+          const price = Number(card.dataset.price);
+          const inStock = card.dataset.stock === 'true';
+          const matchesCategory = selectedCategory === 'all' || category === selectedCategory;
+          const matchesPrice = price <= maxPrice;
+          const matchesStock = !showOnlyStock || inStock;
+          const shouldShow = matchesCategory && matchesPrice && matchesStock;
+
+          card.classList.toggle('is-hidden', !shouldShow);
+          if (shouldShow) visibleCount++;
+        });
+
+        resultCount.textContent = visibleCount;
+      }
+
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          chips.forEach((item) => item.classList.remove('active'));
+          chip.classList.add('active');
+          applyFilters();
+        });
+      });
+
+      priceRange.addEventListener('input', () => {
+        priceValue.textContent = `৳${priceRange.value}`;
+        applyFilters();
+      });
+
+      stockCheckbox.addEventListener('change', applyFilters);
+
+      document.querySelectorAll('.add-to-cart-btn').forEach((button) => {
+        button.addEventListener('click', () => {
+          const productName = button.closest('.card-body').querySelector('.card-title').textContent;
+          alert(`${productName} added to cart!`);
+        });
+      });
+
+      applyFilters();
+    </script>
   </body>
 </html>

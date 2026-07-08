@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>e-commerce</title>
+    <title>Klik Store | About Us</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -20,9 +20,10 @@
     <!--Header Part Start-->
     <nav class="navbar navbar-expand-lg">
       <div class="container">
-        <a class="navbar-brand" href="index.html"
-          ><picture> <img src="images/logo.png" alt="logo.png" /> </picture
-        ></a>
+        <a class="navbar-brand brand-logo" href="index.html">
+          <span class="brand-icon">🍎</span>
+          <span class="brand-text">Klik Store</span>
+        </a>
         <button
           class="navbar-toggler"
           type="button"
@@ -72,72 +73,94 @@
     <!--Header Part End-->
 
     <!-- About Part Start -->
-    <div class="container py-5">
-      <div class="row align-items-center g-5">
-        <div class="col-lg-6">
-          <span
-            class="text-danger fw-semibold text-uppercase small tracking-wider"
-            >OUR PASSION</span
-          >
-          <h2 class="display-5 fw-bold text-dark mt-2 mb-4">
-            Redefining Craftsmanship for the Modern Era
-          </h2>
-          <p class="lead text-muted mb-4">
-            Founded in 2018, ShopSphere began with a simple mission: to create
-            beautifully designed, ethically made daily essentials that stand the
-            test of time.
-          </p>
-          <p class="text-muted mb-5">
-            We partner with family-owned Italian tanneries and sustainable
-            fabric manufacturers to ensure every single piece is handcrafted
-            with precision, respect, and zero waste.
-          </p>
-
-          <div class="row g-4">
-            <div class="col-sm-6">
-              <div class="d-flex align-items-start gap-3">
-                <div class="bg-light text-danger p-2.5 rounded-3">
-                  <i class="bi bi-shield-check fs-4"></i>
-                </div>
-                <div>
-                  <h4 class="h6 fw-bold mb-1">Ethical Sourcing</h4>
-                  <p class="small text-muted mb-0">
-                    100% trace-certified leather and organic fabrics.
-                  </p>
-                </div>
-              </div>
+    <section class="about-page">
+      <div class="container py-5">
+        <div class="about-hero row align-items-center g-5">
+          <div class="col-lg-7">
+            <span class="about-badge">About Klik Store</span>
+            <h2>We bring the freshest everyday essentials straight to your home.</h2>
+            <p>
+              Klik Store is a modern grocery and fruit store designed for families
+              who value healthy food, fair prices, and fast service. From fresh
+              produce to daily essentials, we make every shopping trip simple,
+              reliable, and joyful.
+            </p>
+            <div class="about-cta">
+              <a href="collection.html" class="btn btn-light fw-bold">Explore Collection</a>
+              <a href="contact.html" class="btn btn-outline-light">Contact Us</a>
             </div>
-            <div class="col-sm-6">
-              <div class="d-flex align-items-start gap-3">
-                <div class="bg-light text-danger p-2.5 rounded-3">
-                  <i class="bi bi-arrow-repeat fs-4"></i>
-                </div>
-                <div>
-                  <h4 class="h6 fw-bold mb-1">Circular Guarantee</h4>
-                  <p class="small text-muted mb-0">
-                    Send back old bags for store credit and recycle.
-                  </p>
-                </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="about-image-card">
+              <img src="images/fruiBanner.jpg" alt="Fresh fruits" />
+              <div class="about-image-content">
+                <h4>Fresh every morning</h4>
+                <p>Locally sourced produce and trusted quality in every basket.</p>
               </div>
             </div>
           </div>
         </div>
 
-        <div class="col-lg-6">
-          <div class="bg-light border rounded-4 p-5 text-center shadow-sm">
-            <i class="bi bi-building fs-1 text-muted opacity-50 mb-3"></i>
-            <h3 class="fw-bold">Handcrafted in Florence</h3>
-            <p class="text-muted small px-lg-4">
-              Watch an exclusive tour of our partner workshop, seeing how our
-              master artisans craft each piece with precision.
-            </p>
-            <a href="#" class="btn btn-outline-dark rounded-pill px-4 mt-3"
-              ><i class="bi bi-play-fill me-1"></i> Watch Video</a
-            >
+        <div class="row g-4 mt-2">
+          <div class="col-md-4">
+            <div class="about-feature-card">
+              <div class="about-icon"><i class="fa-solid fa-leaf"></i></div>
+              <h3>100% Fresh</h3>
+              <p>We handpick fruits and vegetables to ensure every item is healthy and vibrant.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="about-feature-card">
+              <div class="about-icon"><i class="fa-solid fa-truck-fast"></i></div>
+              <h3>Fast Delivery</h3>
+              <p>Enjoy quick and secure delivery so your essentials arrive right on time.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="about-feature-card">
+              <div class="about-icon"><i class="fa-solid fa-shield-heart"></i></div>
+              <h3>Trusted Quality</h3>
+              <p>We partner with reliable growers and suppliers to keep quality consistent.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-story row align-items-center g-5 mt-2">
+          <div class="col-lg-6">
+            <div class="about-story-card">
+              <span class="about-badge">Our Story</span>
+              <h3>From local farms to your doorstep</h3>
+              <p>
+                Klik Store believes good food should be accessible, affordable, and
+                convenient for every home. That is why we connect customers with
+                trusted growers and deliver carefully packed products every day.
+              </p>
+              <ul class="about-list">
+                <li><i class="fa-solid fa-circle-check"></i> Daily fresh arrivals</li>
+                <li><i class="fa-solid fa-circle-check"></i> Affordable family bundles</li>
+                <li><i class="fa-solid fa-circle-check"></i> Friendly customer support</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="about-stats">
+              <div class="stat-box">
+                <strong>10k+</strong>
+                <span>Happy customers</span>
+              </div>
+              <div class="stat-box">
+                <strong>98%</strong>
+                <span>Positive reviews</span>
+              </div>
+              <div class="stat-box">
+                <strong>24/7</strong>
+                <span>Support service</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
-    </div>
+    </section>
 
     <!-- About Part End -->
 
